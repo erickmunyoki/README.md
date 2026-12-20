@@ -1,0 +1,16 @@
+ProductID,ProductName,Category,Subcategory,UnitPriceKES,UnitCostKES
+101,Unga Maize Flour 2kg,Groceries,Milling,180,135
+102,Cooking Oil 1L,Groceries,Oils,320,255
+103,Fresh Milk 1L,Dairy,Milk,85,62
+104,White Bread 400g,Bakery,Bread,70,48
+105,Tea Leaves 500g,Beverages,Tea,260,205
+106,Sugar 2kg,Groceries,Sugar,310,250
+107,Yoghurt 500ml,Dairy,Yoghurt,120,82
+108,Bottled Water 1L,Beverages,Water,60,28
+109,Washing Powder 1kg,Household,Cleaning,240,185
+110,Bathing Soap 800g,Household,Personal Care,190,142
+111,Rice 2kg,Groceries,Cereals,340,275
+112,Eggs Tray,Dairy,Eggs,450,370
+113,Soft Drink 500ml,Beverages,Soft Drinks,75,42
+114,Toilet Tissue 10-pack,Household,Paper,280,210
+115,Biscuits 200g,Snacks,Biscuits,95,58
